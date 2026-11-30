@@ -1,0 +1,72 @@
+[
+  {
+    "id": "p001",
+    "name": "Ada Lovelace",
+    "category": "Science & technology",
+    "date": "2026-01-12",
+    "description": "English mathematician and writer, widely recognised for her work on Charles Babbage's proposed mechanical general-purpose computer."
+  },
+  {
+    "id": "p002",
+    "name": "Alan Turing",
+    "category": "Science & technology",
+    "date": "2026-01-13",
+    "description": "British mathematician and computer scientist whose work helped lay the foundations of computer science and artificial intelligence."
+  },
+  {
+    "id": "p003",
+    "name": "Amelia Earhart",
+    "category": "Exploration",
+    "date": "2026-01-14",
+    "description": "American aviation pioneer and author, known for her record-setting flights and contributions to the advancement of women in aviation."
+  },
+  {
+    "id": "p004",
+    "name": "Frida Kahlo",
+    "category": "Arts & culture",
+    "date": "2026-01-15",
+    "description": "Mexican painter known for vivid self-portraits and works exploring identity, the human body, and Mexican culture."
+  },
+  {
+    "id": "p005",
+    "name": "James Baldwin",
+    "category": "Arts & culture",
+    "date": "2026-01-16",
+    "description": "American writer and social critic whose essays, novels, and plays explored race, identity, and social justice."
+  },
+  {
+    "id": "p006",
+    "name": "Katherine Johnson",
+    "category": "Science & technology",
+    "date": "2026-01-17",
+    "description": "American mathematician whose calculations were critical to the success of early crewed spaceflights."
+  },
+  {
+    "id": "p007",
+    "name": "Nelson Mandela",
+    "category": "Politics & leadership",
+    "date": "2026-01-18",
+    "description": "South African anti-apartheid leader and statesman who became the country's first Black president."
+  },
+  {
+    "id": "p008",
+    "name": "Wangari Maathai",
+    "category": "Activism",
+    "date": "2026-01-19",
+    "description": "Kenyan environmentalist and political activist who founded the Green Belt Movement and received the Nobel Peace Prize."
+  },
+  {
+    "id": "p009",
+    "name": "Yayoi Kusama",
+    "category": "Arts & culture",
+    "date": "2026-01-20",
+    "description": "Japanese contemporary artist known for immersive installations, repeating patterns, and polka-dot motifs."
+  },
+  {
+    "id": "p010",
+    "name": "Zora Neale Hurston",
+    "category": "Arts & culture",
+    "date": "2026-01-21",
+    "description": "American author and anthropologist associated with the Harlem Renaissance, celebrated for her novels and folklore research."
+  }
+]
