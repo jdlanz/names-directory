@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A searchable directory of people's names.">
   <meta name="theme-color" content="#f7f8fa">
-  <title>Two Waves of Solidarity — Directory of Names</title>
+  <title>Two Waves of Solidarity - Names Directory</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
@@ -24,59 +24,3 @@
 
     <section class="database" aria-label="Names database">
       <div class="database-top">
-        <div>
-          <p class="eyebrow">THE DIRECTORY</p>
-          <h2>Names <span id="result-count" class="count-pill">0</span></h2>
-        </div>
-        <label class="sort-label">Sort by
-          <select id="sort-select" aria-label="Sort names">
-            <option value="name-asc">Name A–Z</option>
-            <option value="name-desc">Name Z–A</option>
-            <option value="date-desc">Newest first</option>
-            <option value="date-asc">Oldest first</option>
-          </select>
-        </label>
-      </div>
-
-      <div class="controls">
-        <label class="search-wrap">
-          <span class="sr-only">Search names</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
-          <input id="search-input" type="search" placeholder="Search names or descriptions..." autocomplete="off">
-          <kbd>/</kbd>
-        </label>
-        <label class="filter-wrap">
-          <span class="sr-only">Filter by category</span>
-          <select id="category-select"><option value="">All categories</option></select>
-        </label>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th scope="col">NAME</th><th scope="col">CATEGORY</th><th scope="col">DATE ADDED</th><th scope="col"><span class="sr-only">Open record</span></th></tr></thead>
-          <tbody id="names-body"></tbody>
-        </table>
-        <div id="empty-state" class="empty-state" hidden>
-          <span class="empty-icon">⌕</span>
-          <h3>No names found</h3>
-          <p>Try a different search term or category.</p>
-          <button id="clear-button" class="text-button">Clear filters</button>
-        </div>
-      </div>
-      <footer class="table-footer"><span id="showing-count">Showing 0 names</span><span>DATA STORED IN <code>data/names.json</code></span></footer>
-    </section>
-    <p class="privacy-note">A lightweight static website. No account, tracking, or external database required.</p>
-  </main>
-
-  <dialog id="detail-dialog" class="detail-dialog">
-    <button class="dialog-close" id="dialog-close" aria-label="Close details">×</button>
-    <p class="eyebrow">NAME DETAILS</p>
-    <h2 id="detail-name"></h2>
-    <div class="detail-meta"><span id="detail-category" class="category-tag"></span><span id="detail-date"></span></div>
-    <p id="detail-description" class="detail-description"></p>
-  </dialog>
-  <script>
-    // The browser's native dialog is intentionally used for accessible record details.
-  </script>
-</body>
-</html>
