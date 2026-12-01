@@ -1,4 +1,4 @@
-# Names — GitHub Pages directory
+# two-waves-of-solidarity — GitHub Pages directory
 
 A responsive, searchable people directory built with plain HTML, CSS, and JavaScript. It has no build step, framework, backend, or paid hosting requirement.
 
